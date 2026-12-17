@@ -1,6 +1,7 @@
 import Welcome from "@/components/Welcome";
 import ShimmerQuote from "@/components/ShimmerQuote";
 import BootcampFooter from "@/components/BootcampFooter";
+import Konfetti from "@/components/Konfetti";
 
 export default function Home() {
   const motto = process.env.NEXT_PUBLIC_MOTTO;
@@ -12,6 +13,8 @@ export default function Home() {
       </div>
 
       <BootcampFooter />
+
+      <Konfetti />
     </main>
   );
 }
